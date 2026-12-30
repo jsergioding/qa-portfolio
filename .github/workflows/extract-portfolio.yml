@@ -1,0 +1,35 @@
+name: Extract portfolio website files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "extract-portfolio-trigger.txt"
+      - ".github/workflows/extract-portfolio.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract website files into repository root
+        run: |
+          test -f qa-portfolio-github-ready.zip
+          mkdir -p /tmp/portfolio
+          unzip -o qa-portfolio-github-ready.zip -d /tmp/portfolio
+          cp -R /tmp/portfolio/qa-portfolio/. .
+          rm -f extract-portfolio-trigger.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Extract QA portfolio website files"
+            git push
+          fi
