@@ -27,7 +27,7 @@
 
 <a class="scorecard" href="https://qascorecard.netlify.app/" aria-label="Try QA Scorecard"><span class="scorecard-top"><span class="scorecard-badge">Built by me</span><span class="scorecard-arrow" aria-hidden="true">↗</span></span><span class="scorecard-title">Meet QA Scorecard</span><span class="scorecard-desc">See where your product would break before a user finds it. Ten questions, an instant score out of 100, and the gaps that cost you revenue. Free, no signup.</span><span class="scorecard-link">Try QA Scorecard <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 <div class="btns"><a class="btn primary" href="case-studies.html">See my case studies <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" href="work-with-me.html">Work with me</a></div>
-<div class="stats"><div><b>4+</b><span>Years testing</span></div><div><b>500+</b><span>Bugs reported</span></div><div><b>45+</b><span>Releases tested</span></div></div>
+<div class="stats"><div><b data-experience-start="2022-02">4+</b><span>Years testing</span></div><div><b>500+</b><span>Bugs reported</span></div><div><b>45+</b><span>Releases tested</span></div></div>
 </div>
 <div>
 <div class="report"><div class="report-top"><span class="sev critical">Critical</span><span class="mono">Fuji.Trade · Web &amp; Mobile</span></div>
@@ -76,7 +76,7 @@ window.addEventListener("pageshow",function(){d.body.classList.remove("leaving")
 var sel=".section-head,.case,.svc,.proof article,.anat>*,.ref,.issue,figure,.spec>*,.tiles>*,.pager a,.cta-band,.prose h2,.about-grid>*,.tags";var els=[].slice.call(d.querySelectorAll(sel));
 if("IntersectionObserver"in window&&!rm){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12,rootMargin:"0px 0px -6% 0px"});
 els.forEach(function(el,i){el.classList.add("rv");el.style.setProperty("--d",(i%3)*80+"ms");io.observe(el)})}
-var st=d.querySelectorAll(".stats b");[].forEach.call(st,function(b){var m=b.textContent.match(/^(\d+)(.*)$/);if(!m||rm)return;var n=+m[1],suf=m[2],t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1),v=Math.round(n*(1-Math.pow(1-p,3)));b.textContent=v+suf;if(p<1)requestAnimationFrame(f)}b.textContent="0"+suf;requestAnimationFrame(f)})})();</script>
+var exp=d.querySelector("[data-experience-start]");if(exp){var start=exp.getAttribute("data-experience-start").split("-").map(Number),now=new Date(),years=now.getFullYear()-start[0]-(now.getMonth()+1<start[1]?1:0);exp.textContent=Math.max(0,years)+"+";}var st=d.querySelectorAll(".stats b");[].forEach.call(st,function(b){var m=b.textContent.match(/^(\d+)(.*)$/);if(!m||rm)return;var n=+m[1],suf=m[2],t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1),v=Math.round(n*(1-Math.pow(1-p,3)));b.textContent=v+suf;if(p<1)requestAnimationFrame(f)}b.textContent="0"+suf;requestAnimationFrame(f)})})();</script>
 <script>(function(){var b=document.getElementById("themeBtn"),R=document.documentElement,mq=window.matchMedia("(prefers-color-scheme: dark)");
 function cur(){var a=R.getAttribute("data-theme");return a||(mq.matches?"dark":"light")}
 function sync(){if(b)b.setAttribute("data-mode",cur())}
