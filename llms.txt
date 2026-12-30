@@ -1,0 +1,29 @@
+# Damilola Oludayo — QA Specialist & QA Partner
+
+> Professional portfolio describing product QA, structured bug investigation, release checks and selected case studies.
+
+## Main pages
+- https://damilola-qa.pages.dev/
+- https://damilola-qa.pages.dev/about.html
+- https://damilola-qa.pages.dev/work-with-me.html
+- https://damilola-qa.pages.dev/case-studies.html
+
+## Selected case studies
+- https://damilola-qa.pages.dev/mita-livie.html
+- https://damilola-qa.pages.dev/fuji-trade.html
+- https://damilola-qa.pages.dev/satoshi-network.html
+- https://damilola-qa.pages.dev/socrates.html
+- https://damilola-qa.pages.dev/invoix-solana.html
+- https://damilola-qa.pages.dev/kucoin-web3-wallet.html
+- https://damilola-qa.pages.dev/engrama.html
+- https://damilola-qa.pages.dev/jagsim.html
+- https://damilola-qa.pages.dev/sugarsenpai.html
+
+## Related work
+- QA Scorecard: https://qascorecard.netlify.app/
+- GitHub: https://github.com/Absolutekin
+
+## Contact
+- jsergioding@gmail.com
+
+Project descriptions are portfolio evidence, not endorsements. No guarantee of defect detection or release outcomes is implied.
