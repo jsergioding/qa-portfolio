@@ -1,6 +1,6 @@
 # Damilola Oludayo — QA Specialist & QA Partner
 
-> Professional portfolio describing product QA, structured bug investigation, release checks and selected case studies.
+> Professional portfolio describing product QA, structured bug investigation, release checks, selected case studies and an independent human-led AI response evaluation project.
 
 ## Main pages
 - https://damilola-qa.pages.dev/
@@ -18,6 +18,11 @@
 - https://damilola-qa.pages.dev/engrama.html
 - https://damilola-qa.pages.dev/jagsim.html
 - https://damilola-qa.pages.dev/sugarsenpai.html
+- https://damilola-qa.pages.dev/relicheck-ai.html
+
+## Independent AI evaluation project
+- ReliCheck AI project: https://damilola-qa.pages.dev/relicheck-ai.html
+- ReliCheck is in development and demonstrates a human-led review workflow; it is not presented as a completed client engagement or automated model-judging system.
 
 ## Related work
 - QA Scorecard: https://qascorecard.netlify.app/
